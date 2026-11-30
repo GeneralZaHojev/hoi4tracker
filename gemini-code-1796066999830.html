@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D2PT Style Navbar</title>
+  <!-- Подключаем шрифт Inter для чистого современного вида -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Подключаем иконки Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <!-- Левая часть: Уведомления и Логотип -->
+    <div class="nav-left">
+      <button class="notif-btn" aria-label="Уведомления">
+        <i data-lucide="bell" class="bell-icon"></i>
+        <span class="notif-badge">19</span>
+      </button>
+
+      <a href="#" class="brand-logo">
+        <span class="logo-dota">D2</span>
+        <span class="logo-shield"><i data-lucide="shield-check"></i></span>
+        <span class="logo-text">T</span>
+      </a>
+    </div>
+
+    <!-- Центральная часть: Основные пункты меню -->
+    <nav class="nav-links">
+      <a href="#" class="nav-item active">
+        <i data-lucide="home"></i>
+        <span>Home</span>
+      </a>
+
+      <a href="#" class="nav-item">
+        <i data-lucide="heart"></i>
+        <span>Support</span>
+      </a>
+
+      <div class="nav-dropdown">
+        <a href="#" class="nav-item">
+          <i data-lucide="award"></i>
+          <span>Pro</span>
+          <i data-lucide="chevron-down" class="chevron"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#">Pro Matches</a>
+          <a href="#">Pro Players</a>
+          <a href="#">Tournaments</a>
+        </div>
+      </div>
+
+      <a href="#" class="nav-item">
+        <i data-lucide="bar-chart-2"></i>
+        <span>Meta</span>
+      </a>
+
+      <a href="#" class="nav-item">
+        <i data-lucide="swords"></i>
+        <span>Heroes</span>
+      </a>
+
+      <a href="#" class="nav-item">
+        <i data-lucide="users"></i>
+        <span>Players</span>
+      </a>
+
+      <a href="#" class="nav-item">
+        <i data-lucide="layout-grid"></i>
+        <span>Meta Escape</span>
+      </a>
+
+      <div class="nav-dropdown">
+        <a href="#" class="nav-item">
+          <i data-lucide="app-window"></i>
+          <span>Pages</span>
+          <span class="badge-new">NEW</span>
+          <i data-lucide="chevron-down" class="chevron"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#">Patch Notes</a>
+          <a href="#">Tier List</a>
+        </div>
+      </div>
+
+      <div class="nav-dropdown">
+        <a href="#" class="nav-item">
+          <i data-lucide="wrench"></i>
+          <span>Tools</span>
+          <span class="badge-new">NEW</span>
+          <i data-lucide="chevron-down" class="chevron"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#">Draft Simulator</a>
+          <a href="#">Item Builder</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Правая часть: Соцсети и кнопка входа -->
+    <div class="nav-right">
+      <a href="#" class="social-link" title="Discord">
+        <!-- SVG иконка Discord -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028z"/></svg>
+      </a>
+      <a href="#" class="social-link" title="Twitter / X">
+        <i data-lucide="twitter"></i>
+      </a>
+      <a href="#" class="social-link" title="Community">
+        <i data-lucide="flame"></i>
+      </a>
+
+      <button class="login-btn">
+        <i data-lucide="log-in"></i>
+        <span>Log in</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Контентная область для примера -->
+  <main class="content">
+    <h1>Добро пожаловать на сайт</h1>
+    <p>Здесь будет располагаться основной контент вашей страницы.</p>
+  </main>
+
+  <script>
+    // Инициализация иконок Lucide
+    lucide.createIcons();
+  </script>
+</body>
+</html>

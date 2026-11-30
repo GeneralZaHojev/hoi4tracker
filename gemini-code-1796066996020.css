@@ -1,0 +1,258 @@
+:root {
+  --bg-body: #091316;
+  --bg-navbar: #0d1d22;
+  --bg-active: #061013;
+  --bg-hover: #13282f;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --accent-green: #10b981;
+  --accent-red: #993b3b;
+  --badge-red: #b93838;
+  --btn-login-bg: #122a31;
+  --btn-login-border: #224b57;
+  --btn-login-text: #7dd3fc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+}
+
+/* Основной контейнер шапки */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--bg-navbar);
+  height: 64px;
+  padding: 0 24px;
+  border-bottom: 1px solid #162e36;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Левая часть */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.notif-btn {
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--accent-red);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.bell-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.notif-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background-color: var(--badge-red);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 10px;
+  line-height: 1;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.logo-shield {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+}
+
+/* Центральное меню */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: background-color 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-item svg {
+  width: 17px;
+  height: 17px;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.nav-item:hover {
+  background-color: var(--bg-hover);
+}
+
+.nav-item:hover svg,
+.nav-item.active svg {
+  color: #ffffff;
+}
+
+/* Активная вкладка (как Home на скриншоте) */
+.nav-item.active {
+  background-color: var(--bg-active);
+  color: #ffffff;
+}
+
+/* Зеленый бейдж NEW */
+.badge-new {
+  background-color: var(--accent-green);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.chevron {
+  width: 14px !important;
+  height: 14px !important;
+  margin-left: -2px;
+}
+
+/* Выпадающие списки */
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 6px;
+  background-color: var(--bg-navbar);
+  border: 1px solid #1e3d47;
+  border-radius: 10px;
+  min-width: 160px;
+  padding: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.nav-dropdown:hover .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.dropdown-menu a:hover {
+  background-color: var(--bg-hover);
+}
+
+/* Правая часть */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-link {
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  opacity: 0.85;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.social-link:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.social-link svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* Кнопка Log in */
+.login-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--btn-login-bg);
+  border: 1px solid var(--btn-login-border);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.login-btn svg {
+  width: 17px;
+  height: 17px;
+  color: var(--btn-login-text);
+}
+
+.login-btn:hover {
+  background-color: #183842;
+  border-color: #2e6474;
+}
+
+/* Заглушка основного контента */
+.content {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+/* Адаптивность для узких экранов */
+@media (max-width: 1150px) {
+  .navbar {
+    overflow-x: auto;
+    gap: 16px;
+  }
+}
