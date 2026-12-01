@@ -203,5 +203,33 @@
       renderUser(nextSession);
     });
   </script>
+  <script>
+  document.querySelectorAll('.nav-dropdown').forEach((dropdown) => {
+    const trigger = dropdown.querySelector('.nav-item');
+
+    trigger?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+
+      const isOpen = dropdown.classList.contains('open');
+
+      // Закрываем остальные открытые выпадающие списки
+      document.querySelectorAll('.nav-dropdown.open').forEach((other) => {
+        other.classList.remove('open');
+      });
+
+      if (!isOpen) {
+        dropdown.classList.add('open');
+      }
+    });
+  });
+
+  // Закрываем меню при клике вне выпадающего списка
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.nav-dropdown.open').forEach((dropdown) => {
+      dropdown.classList.remove('open');
+    });
+  });
+</script>
   </body>
 </html>
