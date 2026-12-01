@@ -325,7 +325,7 @@ body {
   font-weight: 600;
   text-decoration: none;
   transition: background-color 0.2s ease, border-color 0.2s ease;
-  gap: 6px;
+  gap: 12px;
 }
 
 .stratz-cta:hover {
@@ -352,10 +352,11 @@ body {
 .user-profile {
   align-items: center;
   gap: 10px;
-  padding: 6px 12px;
-  border-radius: 6px;
+  padding: 5px 10px;
+  border-radius: 8px;
   background-color: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.14);
+  white-space: nowrap;
 }
 
 .user-avatar {
